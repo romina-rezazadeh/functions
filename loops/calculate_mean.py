@@ -8,4 +8,5 @@ while i !='':
        i=int(i)
        sum=sum+i
        count=count+1
+
 print(sum/count)
